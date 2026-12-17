@@ -1,0 +1,106 @@
+{
+ "1": {
+  "N": 52430388,
+  "S": 7193,
+  "class_lines": 7193,
+  "family": "families/family_t1.npz",
+  "loss": 0,
+  "t": 1
+ },
+ "12": {
+  "N": 52588576,
+  "S": 86276,
+  "class_lines": 7193,
+  "family": "families/family_t12.npz",
+  "loss": 40,
+  "t": 12
+ },
+ "120": {
+  "N": 54117390,
+  "S": 850575,
+  "class_lines": 7193,
+  "family": "families/family_t120.npz",
+  "loss": 12585,
+  "t": 120
+ },
+ "153": {
+  "N": 54574792,
+  "S": 1079243,
+  "class_lines": 7193,
+  "family": "families/family_t153.npz",
+  "loss": 21286,
+  "t": 153
+ },
+ "20": {
+  "N": 52703384,
+  "S": 143672,
+  "class_lines": 7193,
+  "family": "families/family_t20.npz",
+  "loss": 188,
+  "t": 20
+ },
+ "255": {
+  "N": 55960474,
+  "S": 1771982,
+  "class_lines": 7193,
+  "family": "families/family_t255.npz",
+  "loss": 62233,
+  "t": 255
+ },
+ "3": {
+  "N": 52459164,
+  "S": 21579,
+  "class_lines": 7193,
+  "family": "families/family_t3.npz",
+  "loss": 0,
+  "t": 3
+ },
+ "302": {
+  "N": 56583474,
+  "S": 2083435,
+  "class_lines": 7193,
+  "family": "families/family_t302.npz",
+  "loss": 88851,
+  "t": 302
+ },
+ "36": {
+  "N": 52932310,
+  "S": 258119,
+  "class_lines": 7193,
+  "family": "families/family_t36.npz",
+  "loss": 829,
+  "t": 36
+ },
+ "378": {
+  "N": 57573374,
+  "S": 2578309,
+  "class_lines": 7193,
+  "family": "families/family_t378.npz",
+  "loss": 140645,
+  "t": 378
+ },
+ "577": {
+  "N": 60057914,
+  "S": 3820380,
+  "class_lines": 7193,
+  "family": "families/family_t577.npz",
+  "loss": 329981,
+  "t": 577
+ },
+ "6": {
+  "N": 52502324,
+  "S": 43156,
+  "class_lines": 7193,
+  "family": "families/family_t6.npz",
+  "loss": 2,
+  "t": 6
+ },
+ "63": {
+  "N": 53316308,
+  "S": 450091,
+  "class_lines": 7193,
+  "family": "families/family_t63.npz",
+  "loss": 3068,
+  "t": 63
+ }
+}
