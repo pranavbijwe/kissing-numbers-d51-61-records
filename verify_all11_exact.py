@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Standalone, zero-trust, exact-integer & exact-algebraic verifier for ALL 11 new
-kissing-number world records in dimensions d = 51..61 (beating arXiv:2611.01906v1).
+kissing-number lower bounds in dimensions d = 51..61 (improving on arXiv:2611.01906v1).
 
 Imports ZERO code from any search or repository helper module.
 Uses only standard library + NumPy with provably overflow-free exact integer
@@ -494,7 +494,7 @@ def verify_family(d, k, t, tail_name, fam_name, pub_S, pub_N, G, C0, pub_json):
     loss = t * n_cls - S_exact
     dS = S_exact - pub_S
     dN = N_exact - pub_N
-    assert dN > 0, f"d={d}: did NOT beat published record ({N_exact} <= {pub_N})!"
+    assert dN > 0, f"d={d}: did NOT beat arXiv:2611.01906 baseline ({N_exact} <= {pub_N})!"
 
     print(
         f"  d={d:2d} (k={k:2d}, t={t:3d}, {tail_name:4s}): "
@@ -512,7 +512,7 @@ def verify_family(d, k, t, tail_name, fam_name, pub_S, pub_N, G, C0, pub_json):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Zero-trust exact verifier for d=51..61 kissing records.")
+    ap = argparse.ArgumentParser(description="Zero-trust exact verifier for d=51..61 kissing lower bounds (relative to arXiv:2611.01906).")
     ap.add_argument("--dims", type=int, nargs="*", default=None,
                     help="Subset of dimensions to verify (default: all 11 dims 51..61).")
     args = ap.parse_args()

@@ -1,23 +1,26 @@
-# High-Dimensional Kissing Numbers ($d = 51\dots 61$) — Certified Improved Lower Bounds
+# High-Dimensional Kissing Numbers ($d = 51\dots 61$) — Certified Improvements Over `arXiv:2611.01906`
 
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20(0%20sorry)-blue)](KissingLiftCore.lean)
 [![Exact Integer Verification](https://img.shields.io/badge/Verification-Zero--Trust%20Exact%20Integer%20%2B%20Z%5B%E2%88%9AR%5D-brightgreen)](verify_all11_exact.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Author:** Pranav Bijwe  
-**Date:** December 17, 2026
+**Date:** December 17, 2026 *(benchmark note updated December 18, 2026)*
+
+> [!IMPORTANT]
+> **Priority & Benchmark Clarification (Not World Records):** The constructions in this repository improve upon the 7,193-line $P_{48p}$ antipodal block-lift baseline published in Dmitry Kamenetsky's `arXiv:2611.01906` (November 1, 2026) and [`dimkadimon/KissingNumbers`](https://github.com/dimkadimon/KissingNumbers). However, they are **not** overall state-of-the-art kissing-number lower bounds: substantially stronger constructions across all dimensions $d = 49\dots 61$ (for example, $d = 51$: $52{,}509{,}956$; $d = 60$: $86{,}423{,}592$; $d = 61$: $122{,}604{,}210$) were already published earlier in November 2026 in [`alexlegeartis/KissingNumbers`](https://github.com/alexlegeartis/KissingNumbers). This repository is preserved strictly as a self-contained, exact-verified optimization artifact relative to `arXiv:2611.01906`.
 
 ## Result
 
-Building on Dmitry Kamenetsky's antipodal block lift construction (*Improved lower bounds for the kissing number in dimensions 49 to 61*, `arXiv:2611.01906`, November 2026; [`dimkadimon/KissingNumbers`](https://github.com/dimkadimon/KissingNumbers)), we improve the kissing number lower bound in **every single non-optimal dimension $d = 51, 52, \dots, 61$** (11 of 11 dimensions; $d = 49, 50$ already attain the theoretical zero-overlap ceiling $\mathrm{loss} = 0$ for the 7,193-line $P_{48p}$ class, and our new $d = 51$ construction now hits that exact $\mathrm{loss} = 0$ ceiling as well).
+Building on Dmitry Kamenetsky's antipodal block lift construction (*Improved lower bounds for the kissing number in dimensions 49 to 61*, `arXiv:2611.01906`, November 2026; [`dimkadimon/KissingNumbers`](https://github.com/dimkadimon/KissingNumbers)), we improve upon that paper's lower bounds in **every single non-optimal dimension $d = 51, 52, \dots, 61$** within the fixed 7,193-line $P_{48p}$ class ($d = 49, 50$ already attain the theoretical zero-overlap ceiling $\mathrm{loss} = 0$ for this class, and our $d = 51$ construction attains that exact $\mathrm{loss} = 0$ ceiling as well).
 
-Across all 11 dimensions, the new exact integer automorphism families add **+41,608 touching spheres** over the published November 2026 records (including **+16,508 spheres** in dimension $61$ alone):
+Across all 11 dimensions, the exact integer automorphism families add **+41,608 touching spheres** over the `arXiv:2611.01906` baseline (including **+16,508 spheres** in dimension $61$):
 
-| Dim $d$ | $k = d-48$ | Tail ($2t$) | $t$ | Published `arXiv:2611.01906` ($N_{\text{old}}$) | **Certified New Record ($N_{\text{new}}$)** | Overlap Loss ($7193t - S$) | Gain ($\Delta N$) | Certificate File |
+| Dim $d$ | $k = d-48$ | Tail ($2t$) | $t$ | `arXiv:2611.01906` Baseline ($N_{\text{old}}$) | **Certified Bound ($N_{\text{new}}$)** | Overlap Loss ($7193t - S$) | Gain vs. `arXiv:2611.01906` ($\Delta N$) | Certificate File |
 |---:|---:|---|---:|---:|---:|---:|---:|---|
 | 49 | 1 | $A_1$ (2) | 1 | 52,430,388 | 52,430,388 *(exact ceiling)* | 0 | — | — |
 | 50 | 2 | $A_2$ (6) | 3 | 52,459,164 | 52,459,164 *(exact ceiling)* | 0 | — | — |
-| **51** | 3 | $A_3$ (12) | 6 | 52,502,324 | **52,502,328** | **0** *(exact ceiling!)* | **+4** | `families/family_d51_t6.npz` |
+| **51** | 3 | $A_3$ (12) | 6 | 52,502,324 | **52,502,328** | **0** *(exact ceiling)* | **+4** | `families/family_d51_t6.npz` |
 | **52** | 4 | $D_4$ (24) | 12 | 52,588,576 | **52,588,596** | 30 | **+20** | `families/family_d52_t12.npz` |
 | **53** | 5 | $D_5$ (40) | 20 | 52,703,384 | **52,703,462** | 149 | **+78** | `families/family_d53_t20.npz` |
 | **54** | 6 | $E_6$ (72) | 36 | 52,932,310 | **52,932,502** | 733 | **+192** | `families/family_d54_t36.npz` |
@@ -28,7 +31,7 @@ Across all 11 dimensions, the new exact integer automorphism families add **+41,
 | **59** | 11 | $P_{11c}$ (604) | 302 | 56,583,474 | **56,590,892** | 85,142 | **+7,418** | `families/family_d59_t302.npz` |
 | **60** | 12 | $K_{12}$ (756) | 378 | 57,573,374 | **57,582,868** | 135,898 | **+9,494** | `families/family_d60_t378.npz` |
 | **61** | 13 | $P_{13}$ (1,154) | 577 | 60,057,914 | **60,074,422** | 321,727 | **+16,508** | `families/family_d61_64k.npz` |
-| **Total** | — | — | **1,922** | — | **11/11 non-optimal dims beaten** | — | **+41,608** | — |
+| **Total** | — | — | **1,922** | — | **11/11 `arXiv:2611.01906` baselines improved** | — | **+41,608** | — |
 
 ## How These Bounds Were Obtained
 

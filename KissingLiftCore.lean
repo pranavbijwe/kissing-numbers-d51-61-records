@@ -152,7 +152,7 @@ end Algebra
 
 /-! ### Part 2: Exact arithmetic verification of the d=61 kissing number count -/
 
-theorem count_d61_world_record :
+theorem count_d61_lift :
     52416000 + 2 * 3822371 + 2 * 577 = 60061896 := by
   rfl
 
@@ -175,4 +175,4 @@ end AntipodalBlockLift
 #print axioms AntipodalBlockLift.case_X2_X2_same_block
 #print axioms AntipodalBlockLift.case_X2_X2_diff_block
 #print axioms AntipodalBlockLift.cardinality_identity
-#print axioms AntipodalBlockLift.count_d61_world_record
+#print axioms AntipodalBlockLift.count_d61_lift
